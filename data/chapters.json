@@ -1,1 +1,404 @@
-
+[
+  {
+    "id": "ENT-001",
+    "serial": 1,
+    "title": "Pitfall Traps",
+    "slug": "pitfall-traps",
+    "category": "Field Sampling Methods",
+    "summary": "A practical guide to passive ground-level sampling, target organisms, field deployment, capture efficiency and responsible interpretation.",
+    "keywords": [
+      "pitfall trap",
+      "passive sampling",
+      "ground beetles",
+      "Carabidae",
+      "ants",
+      "spiders",
+      "activity-density",
+      "field sampling"
+    ],
+    "contributor": {
+      "name": "Contributor name to be added",
+      "studentId": "ENT-001"
+    },
+    "reviewStatus": "draft",
+    "coverImage": "assets/images/chapters/ENT-001/cover.webp",
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Method at a glance",
+        "type": "callout",
+        "content": "Passive sampling. Main targets include ground-active beetles, ants and spiders; other surface-active arthropods may also be collected."
+      },
+      {
+        "id": "objectives",
+        "title": "Learning objectives",
+        "type": "list",
+        "items": [
+          "Define a pitfall trap and explain passive sampling.",
+          "Recognise the main ground-active arthropod groups collected.",
+          "Describe trap construction, installation and field-record requirements.",
+          "Interpret capture-efficiency figures without treating catches as absolute population density.",
+          "Identify limitations, bycatch risks and good-practice precautions."
+        ]
+      },
+      {
+        "id": "what-is-it",
+        "title": "1. What is a pitfall trap?",
+        "type": "paragraphs",
+        "content": [
+          "A pitfall trap is a container buried in the ground so that its opening is level with the soil surface. When an arthropod walking across the ground encounters the opening, it may fall inside and become trapped.",
+          "The method is called passive sampling because the basic trap does not need to attract or chase the organism; it intercepts animals that are already moving through the habitat."
+        ],
+        "figure": {
+          "number": "Figure 1",
+          "title": "Basic structure of a pitfall trap",
+          "image": "assets/images/chapters/ENT-001/fig-1-trap-structure.webp",
+          "alt": "Labelled side-view diagram of a pitfall trap showing soil surface, flush rim, collection cup, optional funnel, preservative, raised rain cover and a ground-active arthropod.",
+          "caption": "A typical pitfall trap installed at ground level. Funnel, cover and preservative are optional components selected according to the study objective.",
+          "placeholder": "Create a labelled side-view diagram: soil surface, flush rim, collection cup, optional funnel, preservative (if used), raised rain cover and a ground-active arthropod."
+        }
+      },
+      {
+        "id": "history",
+        "title": "2. A short history: from an observation to a global field method",
+        "type": "paragraphs",
+        "content": [
+          "The story of pitfall trapping began with a simple ecological question: how can researchers collect animals that spend much of their lives moving close to the ground, often hidden beneath vegetation or leaf litter? In the late nineteenth century, German zoologist Friedrich Dahl used pitfall-type traps in studies of ground-dwelling fauna. His early work is commonly cited as a starting point in the scientific development of the method (Dahl, 1896).",
+          "The technique became more recognisable during the twentieth century. Hertz (1927) described its use in studying predatory beetles, and Barber (1931) later published a practical design for collecting cave-inhabiting insects. The Barber design helped establish the familiar arrangement: a collecting container set flush with the ground, often containing a liquid that preserves or kills captured specimens. The name “Barber trap” is still used for this type of pitfall trap.",
+          "From a modest container in the soil, the method spread into studies of forests, grasslands, farms, caves, deserts and other habitats worldwide. Researchers adapted the basic design with rain covers, funnels, drift fences and different collecting liquids. Today, pitfall traps are widely used in biodiversity surveys, agricultural ecology and long-term insect monitoring. Their simplicity made them popular; understanding their sampling bias made them scientifically useful."
+        ]
+      },
+      {
+        "id": "organisms",
+        "title": "3. Which organisms are collected?",
+        "type": "table",
+        "headers": [
+          "Group",
+          "Examples commonly collected",
+          "How to interpret the catch"
+        ],
+        "rows": [
+          [
+            "Ground beetles (Coleoptera: Carabidae)",
+            "Pterostichus, Bembidion and other surface-active carabids",
+            "A major target group; often useful for comparing ground-beetle activity and assemblages."
+          ],
+          [
+            "Rove beetles (Coleoptera: Staphylinidae)",
+            "Small and medium-sized predatory or scavenging rove beetles",
+            "Frequently collected, but capture varies with body size, habitat and preservative."
+          ],
+          [
+            "Ants (Hymenoptera: Formicidae)",
+            "Worker ants moving between nests and food sources",
+            "Useful for sampling activity and species occurrence; not every ant species is equally catchable."
+          ],
+          [
+            "Spiders (Arachnida: Araneae)",
+            "Wolf spiders (Lycosidae), ground-running and wandering spiders",
+            "Common non-insect arthropod targets; catches reflect movement as well as local abundance."
+          ],
+          [
+            "Other beetles",
+            "Darkling beetles (Tenebrionidae), scarab beetles (Scarabaeoidea), some small beetle families",
+            "Collected where adults are active on the soil surface; results are habitat- and species-dependent."
+          ],
+          [
+            "Other soil-surface arthropods",
+            "Springtails (Collembola), mites (Acari), woodlice (Isopoda), millipedes (Diplopoda), centipedes (Chilopoda), harvestmen (Opiliones), scorpions",
+            "These are not insects, but may be important components of a pitfall sample."
+          ],
+          [
+            "Incidental / non-target organisms",
+            "Occasional flying insects, small amphibians, reptiles or other small vertebrates",
+            "Not the main purpose of a standard insect pitfall trap; bycatch should be minimised and documented."
+          ]
+        ],
+        "note": "Spiders, mites, centipedes and millipedes are arthropods, but they are not insects. Use “ground-dwelling arthropods” for the full catch and “insects” only for the insect groups."
+      },
+      {
+        "id": "materials",
+        "title": "4. Materials required",
+        "type": "list",
+        "items": [
+          "A sturdy plastic cup, jar or cylindrical container.",
+          "A raised protective cover that blocks heavy rain and falling debris without blocking ground-level access.",
+          "An optional funnel or retention insert, depending on the target organisms.",
+          "A suitable preservative for a wet trap, or no liquid for a dry/live-capture design.",
+          "A trowel, forceps, labelled sample vial and waterproof marker.",
+          "For comparisons between sites or treatments, use the same container dimensions, materials and design wherever possible."
+        ],
+        "figure": {
+          "number": "Figure 2",
+          "title": "Materials used for trap construction",
+          "image": "assets/images/chapters/ENT-001/fig-2-materials.webp",
+          "alt": "Selected pitfall-trap container, cover, optional funnel, digging tool, forceps and labelled sample vial arranged together.",
+          "caption": "Materials selected for constructing the pitfall trap.",
+          "placeholder": "Photograph the selected container, cover, optional funnel, digging tool, forceps and labelled vial arranged together."
+        }
+      },
+      {
+        "id": "installation",
+        "title": "5. How to construct and install a pitfall trap",
+        "type": "list",
+        "items": [
+          "Select a container of suitable diameter and depth for the target group.",
+          "Dig a hole deep enough to hold the container securely.",
+          "Place the container so its rim is exactly flush with the surrounding soil; close any gaps around the edge.",
+          "Add a funnel or retention insert if required by the design.",
+          "For a wet trap, add the selected preservative in an appropriate amount. For live capture, leave the container dry and plan frequent inspections.",
+          "Fit a raised cover, label the trap and record its location, date and design."
+        ],
+        "figures": [
+          {
+            "number": "Figure 3",
+            "title": "Preparing and placing the container",
+            "image": "assets/images/chapters/ENT-001/fig-3-installation.webp",
+            "alt": "A hole being prepared and a collection container positioned in the soil.",
+            "caption": "The container is placed securely in the soil before its rim is levelled.",
+            "placeholder": "Show the hole being prepared and the container positioned in the soil."
+          },
+          {
+            "number": "Figure 4",
+            "title": "Correct soil-level installation",
+            "image": "assets/images/chapters/ENT-001/fig-4-flush-rim.webp",
+            "alt": "Close side view showing the trap rim exactly level with the surrounding soil.",
+            "caption": "A flush rim allows ground-active arthropods to walk into the opening; a raised rim can prevent entry.",
+            "placeholder": "Use a close side-view photograph showing the container rim exactly level with the surrounding soil."
+          },
+          {
+            "number": "Figure 5",
+            "title": "Completed pitfall trap",
+            "image": "assets/images/chapters/ENT-001/fig-5-completed-trap.webp",
+            "alt": "Completed pitfall trap viewed from above and side, including its raised protective cover.",
+            "caption": "The completed trap is accessible to ground-active arthropods while the cover reduces rain and debris entering the container.",
+            "placeholder": "Show the finished trap from above and, if possible, from the side, including its raised cover."
+          }
+        ]
+      },
+      {
+        "id": "deployment",
+        "title": "6. Field deployment and sampling",
+        "type": "paragraphs",
+        "content": [
+          "Traps are placed systematically within a plot, along a transect or across selected habitats. The number of traps, distance between them and exposure period depend on the research question and the habitat.",
+          "To compare sites fairly, keep trap design and sampling effort consistent. Record trap ID, coordinates or site code, installation and collection times, weather, vegetation and any disturbance."
+        ],
+        "table": {
+          "headers": [
+            "Sampling record",
+            "What to document"
+          ],
+          "rows": [
+            [
+              "Trap effort",
+              "Number of traps, replicate ID and total trap-days (one trap operating for 24 hours = one trap-day)."
+            ],
+            [
+              "Placement",
+              "Plot or transect, habitat type and spacing between traps."
+            ],
+            [
+              "Trap design",
+              "Container dimensions, cover, funnel, preservative and whether the trap is wet or dry."
+            ],
+            [
+              "Exposure",
+              "Installation and collection date/time; inspection frequency."
+            ],
+            [
+              "Field conditions",
+              "Rainfall, soil moisture, vegetation/litter and disturbance or trap failure."
+            ]
+          ]
+        },
+        "figure": {
+          "number": "Figure 6",
+          "title": "Pitfall trap in its sampling habitat",
+          "image": "assets/images/chapters/ENT-001/fig-6-field-habitat.webp",
+          "alt": "Wide field photograph showing an installed pitfall trap and its surrounding sampling habitat.",
+          "caption": "Field placement of pitfall traps within the selected sampling habitat.",
+          "placeholder": "Insert a wider original field photograph showing the installed trap and surrounding habitat; a labelled transect layout may be added."
+        }
+      },
+      {
+        "id": "effectiveness",
+        "title": "7. Effectiveness: how many are caught, and how reliable is the method?",
+        "type": "paragraphs",
+        "content": [
+          "Pitfall traps can collect large numbers of ground-active arthropods and are especially useful when researchers want to compare catches across similar habitats or sampling periods. They operate between inspections, can collect nocturnal as well as daytime-active species, and are inexpensive enough to use in replicated surveys.",
+          "However, capture is not automatic: an animal must move close to the opening, fail to avoid it, fall inside and remain there until the trap is checked."
+        ],
+        "subheading": "What do published capture figures tell us?",
+        "extraParagraph": "A review by Skvarla, Larson and Dowling (2014), summarising earlier experimental work, reports that capture probability differs sharply among taxa. Gerlach et al. (2009) found that, on average, about 28% of arthropods that encountered a trap were captured. Across the taxa examined, the reported value ranged from less than 5% for the millipede Enantiulus nanus to about 70% for the ground beetle Pterostichus burmeisteri. In a separate study, Luff (1975) reported that approximately 75% of Carabidae encountering the edge of a pitfall trap were collected.",
+        "table": {
+          "headers": [
+            "Published observation",
+            "Reported value",
+            "What the number means"
+          ],
+          "rows": [
+            [
+              "Gerlach et al. (2009): average across taxa",
+              "About 28%",
+              "Average proportion of arthropods observed encountering a trap that were captured in that study."
+            ],
+            [
+              "Gerlach et al. (2009): Enantiulus nanus (millipede)",
+              "Less than 5%",
+              "A low species-specific capture proportion; many individuals avoided or were not retained by the trap."
+            ],
+            [
+              "Gerlach et al. (2009): Pterostichus burmeisteri (ground beetle)",
+              "About 70%",
+              "A much higher species-specific capture proportion under that study's conditions."
+            ],
+            [
+              "Luff (1975): Carabidae",
+              "About 75%",
+              "Proportion of carabids encountering the trap edge that were collected in that study."
+            ]
+          ]
+        },
+        "note": "These percentages are not the percentage of all insects in a field that will be caught or killed. They refer to defined encounter/capture observations in particular studies. They cannot be transferred directly to a different habitat, species or trap design.",
+        "subheading2": "Why do catches differ?",
+        "list2": [
+          "Movement and activity: fast-moving, actively foraging or mate-searching animals may encounter traps more often.",
+          "Trap avoidance and escape: some species detect the rim, climb out or behave differently after previous capture.",
+          "Body size and morphology: size, walking speed, claws and adhesive structures can influence entry and escape.",
+          "Weather and habitat: temperature, rainfall, soil moisture, vegetation and litter change movement patterns.",
+          "Trap design: opening diameter, depth, colour, material, funnel, cover and preservative can change which species are caught."
+        ],
+        "subheading3": "Activity-density: the key concept",
+        "extraParagraph2": "A pitfall catch reflects both the number of organisms present and how actively they move during the sampling period. This combined measure is called activity-density. A higher catch may mean more individuals are present, but it may also mean that individuals are moving more. Therefore, pitfall catches should not automatically be reported as absolute population density.",
+        "note2": "Report individuals per trap per day (or another clearly defined trap-time unit), together with trap design, sampling duration, habitat and weather. Use the same protocol when comparing sites."
+      },
+      {
+        "id": "mortality",
+        "title": "8. Does the trap kill the insects?",
+        "type": "paragraphs",
+        "content": [
+          "It depends on the design. A wet pitfall trap commonly contains a preservative or killing liquid; organisms that fall in may drown or be killed and preserved for later identification.",
+          "A dry pitfall trap is intended for live capture, but animals may still die if they remain trapped too long because of heat, dehydration, starvation, drowning from rainwater or predation by other trapped organisms. Thus, there is no single reliable number or percentage describing how many insects die in every pitfall trap.",
+          "Pitfall traps may also catch non-target organisms. Responsible studies use suitable covers, funnels or escape features where appropriate, inspect traps regularly, and record bycatch. Preservatives must be handled and disposed of according to safety guidance."
+        ],
+        "table": {
+          "headers": [
+            "Trap type",
+            "What happens to captured organisms",
+            "Typical purpose"
+          ],
+          "rows": [
+            [
+              "Wet / preservative trap",
+              "Usually kills and preserves captured specimens; the chemical used affects specimen quality and which taxa enter.",
+              "Specimen collection, identification and biodiversity inventories."
+            ],
+            [
+              "Dry / live-capture trap",
+              "Aims to keep organisms alive, but survival depends on shelter, temperature, moisture and inspection frequency.",
+              "Live observation, marking or release where ethically and scientifically appropriate."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "pros-cons",
+        "title": "9. Advantages and limitations",
+        "type": "table",
+        "headers": [
+          "Advantages",
+          "Limitations"
+        ],
+        "rows": [
+          [
+            "Low cost and easy to construct from simple materials.",
+            "Catch depends on movement and behaviour as well as abundance."
+          ],
+          [
+            "Collects organisms continuously between inspections, including many nocturnal species.",
+            "Primarily samples ground-active fauna; poor for most canopy-dwelling or flying insects."
+          ],
+          [
+            "Suitable for replicated comparisons among similar habitats or treatments.",
+            "Different species have different probabilities of encountering, entering and escaping."
+          ],
+          [
+            "Can collect several arthropod groups in one sampling session.",
+            "Rain, flooding, evaporation, debris and bycatch can affect samples."
+          ],
+          [
+            "Requires little active searching while deployed.",
+            "Wet traps kill specimens; dry traps can still cause mortality if not checked."
+          ]
+        ]
+      },
+      {
+        "id": "precautions",
+        "title": "10. Precautions and good practice",
+        "type": "list",
+        "items": [
+          "Keep the rim flush with the soil surface and remove gaps around the container.",
+          "Standardise trap design and sampling effort across all comparison groups.",
+          "Protect traps from heavy rain, flooding, livestock and accidental disturbance.",
+          "Use preservatives safely and dispose of them responsibly.",
+          "Inspect live-capture traps frequently and minimise non-target capture and specimen damage.",
+          "Record missing, flooded, disturbed or damaged traps rather than silently excluding them."
+        ],
+        "figure": {
+          "number": "Figure 7",
+          "title": "Sample retrieval and specimen handling",
+          "image": "assets/images/chapters/ENT-001/fig-7-sample-retrieval.webp",
+          "alt": "A collected sample being transferred into a labelled vial with trap ID and collection date.",
+          "caption": "Collected sample labelled with trap ID and collection date. Omit this figure if no actual sampling was performed.",
+          "placeholder": "If field sampling was conducted, show the sample being transferred into a labelled vial. Do not stage or harm live organisms for a photograph."
+        }
+      },
+      {
+        "id": "glossary",
+        "title": "11. Key terms",
+        "type": "table",
+        "headers": [
+          "Term",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "Epigeic / ground-active",
+            "Living or moving on the soil surface."
+          ],
+          [
+            "Passive sampling",
+            "Collecting organisms without actively attracting or pursuing them."
+          ],
+          [
+            "Activity-density",
+            "A catch measure influenced by both organism abundance and movement activity."
+          ],
+          [
+            "Bycatch",
+            "Non-target organisms collected unintentionally."
+          ],
+          [
+            "Trap-day",
+            "One trap operating for one 24-hour period; a measure of sampling effort."
+          ]
+        ]
+      },
+      {
+        "id": "references",
+        "title": "12. References",
+        "type": "references",
+        "items": [
+          "Brown, G. R., & Matthews, I. M. (2016). A review of extensive variation in the design of pitfall traps and a proposal for a standard pitfall trap design for monitoring ground-active arthropod biodiversity. Ecology and Evolution, 6, 3953–3964. https://doi.org/10.1002/ece3.2176",
+          "Dahl, F. (1896). Early work on pitfall-type sampling of ground-dwelling fauna. Historical attribution as discussed in later reviews; consult the original publication when citing the precise title and details.",
+          "Gerlach, A., Voigtländer, K., & Heidger, C. M. (2009). Influences of the behaviour of epigeic arthropods (Diplopoda, Chilopoda, Carabidae) on the efficiency of pitfall trapping. Soil Organisms, 81(3), 773–790.",
+          "Hertz, M. (1927). Huomioita petokuoriaisten olinpaikoista. Lunnon Ystävä, 31, 218–222.",
+          "Luff, M. L. (1975). Some features influencing the efficiency of pitfall traps. Oecologia, 19, 345–357.",
+          "Montgomery, G. A., Belitz, M. W., Guralnick, R. P., & Tingley, M. W. (2021). Standards and best practices for monitoring and benchmarking insects. Frontiers in Ecology and Evolution, 8, 579193. https://doi.org/10.3389/fevo.2020.579193",
+          "Skvarla, M. J., Larson, J. L., & Dowling, A. P. G. (2014). Pitfalls and preservatives: A review. Journal of the Entomological Society of Ontario, 145, 15–43."
+        ]
+      }
+    ]
+  }
+]
