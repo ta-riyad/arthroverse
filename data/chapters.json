@@ -66,7 +66,8 @@
           "The story of pitfall trapping began with a simple ecological question: how can researchers collect animals that spend much of their lives moving close to the ground, often hidden beneath vegetation or leaf litter? In the late nineteenth century, German zoologist Friedrich Dahl used pitfall-type traps in studies of ground-dwelling fauna. His early work is commonly cited as a starting point in the scientific development of the method (Dahl, 1896).",
           "The technique became more recognisable during the twentieth century. Hertz (1927) described its use in studying predatory beetles, and Barber (1931) later published a practical design for collecting cave-inhabiting insects. The Barber design helped establish the familiar arrangement: a collecting container set flush with the ground, often containing a liquid that preserves or kills captured specimens. The name “Barber trap” is still used for this type of pitfall trap.",
           "From a modest container in the soil, the method spread into studies of forests, grasslands, farms, caves, deserts and other habitats worldwide. Researchers adapted the basic design with rain covers, funnels, drift fences and different collecting liquids. Today, pitfall traps are widely used in biodiversity surveys, agricultural ecology and long-term insect monitoring. Their simplicity made them popular; understanding their sampling bias made them scientifically useful."
-        ]
+        ],
+        "note": "A pitfall trap does not provide a perfect census of everything living in a habitat. It provides a repeatable sample of organisms that move across the ground and are susceptible to capture."
       },
       {
         "id": "organisms",
@@ -399,6 +400,7 @@
           "Skvarla, M. J., Larson, J. L., & Dowling, A. P. G. (2014). Pitfalls and preservatives: A review. Journal of the Entomological Society of Ontario, 145, 15–43."
         ]
       }
-    ]
+    ],
+    "subtitle": "A simple ground-level trap with a surprisingly rich ecological story"
   }
 ]
