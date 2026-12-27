@@ -21,7 +21,7 @@
       "studentId": "ENT-001"
     },
     "reviewStatus": "draft",
-    "coverImage": "assets/images/chapters/ENT-001/cover.webp",
+    "coverImage": "assets/images/chapters/ENT-001/cover1.png",
     "sections": [
       {
         "id": "overview",
@@ -52,7 +52,7 @@
         "figure": {
           "number": "Figure 1",
           "title": "Basic structure of a pitfall trap",
-          "image": "assets/images/chapters/ENT-001/fig-1-trap-structure.webp",
+          "image": "assets/images/chapters/ENT-001/fig-1-trap-structure.png",
           "alt": "Labelled side-view diagram of a pitfall trap showing soil surface, flush rim, collection cup, optional funnel, preservative, raised rain cover and a ground-active arthropod.",
           "caption": "A typical pitfall trap installed at ground level. Funnel, cover and preservative are optional components selected according to the study objective.",
           "placeholder": "Create a labelled side-view diagram: soil surface, flush rim, collection cup, optional funnel, preservative (if used), raised rain cover and a ground-active arthropod."
@@ -132,7 +132,7 @@
         "figure": {
           "number": "Figure 2",
           "title": "Materials used for trap construction",
-          "image": "assets/images/chapters/ENT-001/fig-2-materials.webp",
+          "image": "assets/images/chapters/ENT-001/fig-2-materials.png",
           "alt": "Selected pitfall-trap container, cover, optional funnel, digging tool, forceps and labelled sample vial arranged together.",
           "caption": "Materials selected for constructing the pitfall trap.",
           "placeholder": "Photograph the selected container, cover, optional funnel, digging tool, forceps and labelled vial arranged together."
@@ -154,7 +154,7 @@
           {
             "number": "Figure 3",
             "title": "Preparing and placing the container",
-            "image": "assets/images/chapters/ENT-001/fig-3-installation.webp",
+            "image": "assets/images/chapters/ENT-001/fig-3-installation.png",
             "alt": "A hole being prepared and a collection container positioned in the soil.",
             "caption": "The container is placed securely in the soil before its rim is levelled.",
             "placeholder": "Show the hole being prepared and the container positioned in the soil."
@@ -162,7 +162,7 @@
           {
             "number": "Figure 4",
             "title": "Correct soil-level installation",
-            "image": "assets/images/chapters/ENT-001/fig-4-flush-rim.webp",
+            "image": "assets/images/chapters/ENT-001/fig-4-flush-rim.png",
             "alt": "Close side view showing the trap rim exactly level with the surrounding soil.",
             "caption": "A flush rim allows ground-active arthropods to walk into the opening; a raised rim can prevent entry.",
             "placeholder": "Use a close side-view photograph showing the container rim exactly level with the surrounding soil."
@@ -170,7 +170,7 @@
           {
             "number": "Figure 5",
             "title": "Completed pitfall trap",
-            "image": "assets/images/chapters/ENT-001/fig-5-completed-trap.webp",
+            "image": "assets/images/chapters/ENT-001/fig-5-completed-trap.png",
             "alt": "Completed pitfall trap viewed from above and side, including its raised protective cover.",
             "caption": "The completed trap is accessible to ground-active arthropods while the cover reduces rain and debris entering the container.",
             "placeholder": "Show the finished trap from above and, if possible, from the side, including its raised cover."
@@ -216,7 +216,7 @@
         "figure": {
           "number": "Figure 6",
           "title": "Pitfall trap in its sampling habitat",
-          "image": "assets/images/chapters/ENT-001/fig-6-field-habitat.webp",
+          "image": "assets/images/chapters/ENT-001/fig-6-field-habitat.png",
           "alt": "Wide field photograph showing an installed pitfall trap and its surrounding sampling habitat.",
           "caption": "Field placement of pitfall traps within the selected sampling habitat.",
           "placeholder": "Insert a wider original field photograph showing the installed trap and surrounding habitat; a labelled transect layout may be added."
@@ -349,7 +349,7 @@
         "figure": {
           "number": "Figure 7",
           "title": "Sample retrieval and specimen handling",
-          "image": "assets/images/chapters/ENT-001/fig-7-sample-retrieval.webp",
+          "image": "assets/images/chapters/ENT-001/fig-7-sample-retrieval.png",
           "alt": "A collected sample being transferred into a labelled vial with trap ID and collection date.",
           "caption": "Collected sample labelled with trap ID and collection date. Omit this figure if no actual sampling was performed.",
           "placeholder": "If field sampling was conducted, show the sample being transferred into a labelled vial. Do not stage or harm live organisms for a photograph."
