@@ -110,3 +110,7 @@ function setupLightbox() {
   document.addEventListener('keydown', event => { if (event.key === 'Escape') close(); });
 }
 initReader();
+
+// Ladybird reading progress
+const bug=document.body.appendChild(Object.assign(document.createElement('div'),{className:'bug-bar'}));
+addEventListener('scroll',()=>{const m=document.documentElement.scrollHeight-innerHeight;bug.style.width=(m>0?scrollY/m*100:0)+'%'},{passive:true});

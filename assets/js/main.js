@@ -58,3 +58,7 @@ document.addEventListener('keydown', event => {
 });
 document.querySelector('#year').textContent = new Date().getFullYear();
 loadLibrary();
+
+// Ladybird reading progress
+const bug=document.body.appendChild(Object.assign(document.createElement('div'),{className:'bug-bar'}));
+addEventListener('scroll',()=>{const m=document.documentElement.scrollHeight-innerHeight;bug.style.width=(m>0?scrollY/m*100:0)+'%'},{passive:true});
