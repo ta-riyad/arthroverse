@@ -59,6 +59,123 @@ document.addEventListener('keydown', event => {
 document.querySelector('#year').textContent = new Date().getFullYear();
 loadLibrary();
 
+
+
+
+
+const searchInput = document.getElementById("chapter-search");
+const categorySelect = document.getElementById("category-filter");
+const resultsEl = document.getElementById("chapter-results");
+const emptyStateEl = document.getElementById("empty-state");
+
+let chapters = [];
+
+function normalizeText(value = "") {
+  return String(value)
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+function scoreChapter(chapter, rawQuery) {
+  const query = normalizeText(rawQuery);
+  if (!query) return 0;
+
+  const title = normalizeText(chapter.title);
+  const subtitle = normalizeText(chapter.subtitle);
+  const slug = normalizeText(chapter.slug);
+  const id = normalizeText(chapter.id);
+  const summary = normalizeText(chapter.summary);
+  const keywords = normalizeText((chapter.keywords || []).join(" "));
+  const haystack = `${title} ${subtitle} ${slug} ${id} ${summary} ${keywords}`;
+
+  // Every typed token must match somewhere (supports partial words + out-of-order full names)
+  const tokens = query.split(/\s+/);
+  if (!tokens.every((token) => haystack.includes(token))) {
+    return -1;
+  }
+
+  let score = 0;
+  if (title === query) score += 100;
+  else if (title.startsWith(query)) score += 75;
+  else if (title.includes(query)) score += 50;
+
+  if (id === query || slug === query) score += 60;
+  if (keywords.includes(query)) score += 25;
+  if (summary.includes(query)) score += 10;
+
+  return score;
+}
+
+function renderChapters() {
+  const query = searchInput.value;
+  const selectedCategory = categorySelect.value;
+
+  const matches = chapters
+    .filter((ch) => !selectedCategory || ch.category === selectedCategory)
+    .map((ch) => ({ ch, score: scoreChapter(ch, query) }))
+    .filter(({ score }) => score >= 0)
+    .sort((a, b) => b.score - a.score || (a.ch.serial ?? 999) - (b.ch.serial ?? 999))
+    .map(({ ch }) => ch);
+
+  if (matches.length === 0) {
+    resultsEl.innerHTML = "";
+    emptyStateEl.hidden = false;
+    return;
+  }
+
+  emptyStateEl.hidden = true;
+  resultsEl.innerHTML = matches
+    .map(
+      (ch) => `
+      <article class="chapter-card">
+        <a href="chapters/chapter.html?id=${encodeURIComponent(ch.id)}">
+          <img src="${ch.coverImage}" alt="${ch.title}" loading="lazy">
+          <div class="chapter-card-body">
+            <span class="chapter-id">${ch.id}</span>
+            <h3>${ch.title}</h3>
+            <p>${ch.summary || ""}</p>
+          </div>
+        </a>
+      </article>`
+    )
+    .join("");
+}
+
+function populateCategories() {
+  const categories = [...new Set(chapters.map((ch) => ch.category).filter(Boolean))].sort();
+  categories.forEach((cat) => {
+    const opt = document.createElement("option");
+    opt.value = cat;
+    opt.textContent = cat;
+    categorySelect.appendChild(opt);
+  });
+}
+
+// Keyboard shortcut: press "/" to focus search
+document.addEventListener("keydown", (e) => {
+  if (e.key === "/" && document.activeElement !== searchInput && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) {
+    e.preventDefault();
+    searchInput.focus();
+  }
+});
+
+searchInput.addEventListener("input", renderChapters);
+categorySelect.addEventListener("change", renderChapters);
+
+fetch("data/chapters.json")
+  .then((res) => res.json())
+  .then((data) => {
+    chapters = Array.isArray(data) ? data : [];
+    populateCategories();
+    renderChapters();
+  })
+  .catch(() => {
+    resultsEl.innerHTML = '<p class="empty-state">Could not load chapters.</p>';
+  });
+
 // Ladybird reading progress
 const bug=document.body.appendChild(Object.assign(document.createElement('div'),{className:'bug-bar'}));
 addEventListener('scroll',()=>{const m=document.documentElement.scrollHeight-innerHeight;bug.style.width=(m>0?scrollY/m*100:0)+'%'},{passive:true});
