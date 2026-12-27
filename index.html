@@ -1,47 +1,194 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="ENTO LIBRARY — an interactive entomology field guide and student learning repository.">
   <meta name="theme-color" content="#1b1464">
-  <title>ENTO LIBRARY — The Interactive Entomology Field Guide</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <title>ArthroVerse — The Interactive Entomology Field Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:wght@600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/main.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header"><div class="nav-wrap">
-    <a class="brand" href="index.html" aria-label="ENTO LIBRARY home"><span class="brand-mark">E</span><span><strong>ENTO LIBRARY</strong><small>The Interactive Entomology Field Guide</small></span></a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
-    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
-      <a href="#home">Home</a><a href="#about">About</a><a href="#chapters">Chapters</a><a href="#gallery">Gallery</a><a href="#resources">Resources</a><a href="#credits">Credits</a>
-    </nav>
-  </div></header>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="ENTO LIBRARY home">
+        <span class="brand-mark">E</span>
+        <span>
+          <strong>ArthroVerse</strong>
+          <small>The Interactive Entomology Field Guide</small>
+        </span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#chapters">Chapters</a>
+        <a href="#resources">Resources</a>
+        <a href="#credits">Credits</a>
+      </nav>
+    </div>
+  </header>
+
   <main id="main">
     <section id="home" class="hero section-shell">
-      <div class="hero-copy"><p class="eyebrow">ENTOMOLOGY · DIGITAL LEARNING REPOSITORY</p><h1>Explore the<br><em>world of insects.</em></h1>
+      <div class="hero-copy">
+        <p class="eyebrow">ENTOMOLOGY · DIGITAL LEARNING REPOSITORY</p>
+        <h1>Explore the<br><em>world of insects.</em></h1>
         <p class="hero-lead">A visual learning repository for insect sampling, monitoring and management techniques—built to make field knowledge easier to explore, understand and document.</p>
-        <div class="hero-actions"><a class="btn btn-primary" href="#chapters">Explore chapters <span>↗</span></a><a class="text-link" href="#about">Discover the project</a></div>
-        <div class="hero-meta"><span><b>01</b> Featured chapter</span><span><b>76</b> Planned topics</span><span><b>01</b> Available now</span></div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">Explore chapters <span>↗</span></a>
+          <a class="text-link" href="#about">Discover the project</a>
+        </div>
+        <div class="hero-meta">
+          <span><b>01</b> Featured chapter</span>
+          <span><b>76</b> Planned topics</span>
+          <span><b>01</b> Available now</span>
+        </div>
       </div>
-      <div class="hero-visual"><img class="hero-photo" src="assets/images/chapters/ENT-001/cover.webp" alt="Pitfall trap with a raised metal cover in a crop field"></div></section>
-    <section class="snapshot section-shell" aria-label="Project overview"><div><strong id="chapter-count">01</strong><span>Published chapters</span></div><div><strong>76</strong><span>Planned course topics</span></div><div><strong>01</strong><span>Learning repository</span></div><p>Built as a growing academic resource. Counts should be updated as chapters are reviewed and published.</p></section>
+      <div class="hero-visual">
+        <img class="hero-photo" src="assets/images/chapters/ENT-001/cover.webp" alt="Pitfall trap with a raised metal cover in a crop field">
+      </div>
+    </section>
+
+    <section class="snapshot section-shell" aria-label="Project overview">
+      <div><strong id="chapter-count">01</strong><span>Published chapters</span></div>
+      <div><strong>20</strong><span>Chapters</span></div>
+      <div><strong>01</strong><span>Learning zone</span></div>
+      <p>Built as a growing academic resource. Counts should be updated as chapters are reviewed and published.</p>
+    </section>
+
     <section id="chapters" class="section-shell section-block">
-      <div class="section-heading"><div><p class="eyebrow">THE KNOWLEDGE COLLECTION</p><h2>Chapter library<span class="heading-period">.</span></h2><p>Search the collection or browse by field method. More topics can be added through the chapter data file.</p></div><span class="section-index">01 / LIBRARY</span></div>
-      <div class="library-tools"><label class="search-box"><span aria-hidden="true">⌕</span><input id="chapter-search" type="search" placeholder="Search topic, keyword or chapter ID…" aria-label="Search chapters"><kbd>/</kbd></label><label class="filter-label">Category <select id="category-filter"><option value="">All categories</option></select></label></div>
-      <div id="chapter-results" class="chapter-grid" aria-live="polite"><p class="loading">Loading chapter collection…</p></div>
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE KNOWLEDGE COLLECTION</p>
+          <h2>Chapter library<span class="heading-period">.</span></h2>
+          <p>Search the collection or browse by field method. More topics can be added through the chapter data file.</p>
+        </div>
+        <span class="section-index">01 / LIBRARY</span>
+      </div>
+      <div class="library-tools">
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="chapter-search" type="search" placeholder="Search topic, keyword or chapter ID…" aria-label="Search chapters">
+          <kbd>/</kbd>
+        </label>
+        <label class="filter-label">
+          Category
+          <select id="category-filter">
+            <option value="">All categories</option>
+          </select>
+        </label>
+      </div>
+      <div id="chapter-results" class="chapter-grid" aria-live="polite">
+        <p class="loading">Loading chapter collection…</p>
+      </div>
       <p id="empty-state" class="empty-state" hidden>No matching chapters found. Try another keyword or category.</p>
     </section>
-    <section id="about" class="about-band"><div class="section-shell about-grid"><div><p class="eyebrow">WHY ENTO LIBRARY</p><h2>Not just an archive.<br><em>A field guide that grows.</em></h2></div><div><p>ENTO LIBRARY is planned as a structured digital textbook for the Entomology course. Each chapter brings together scientific background, practical documentation, observations, figures and references in a consistent reading experience.</p><p>The collection will expand gradually as student submissions are checked, formatted and approved for publication.</p><a class="text-link light-link" href="README.md">Read the project guide ↗</a></div></div></section>
-    <section id="gallery" class="section-shell section-block"><div class="section-heading"><div><p class="eyebrow">FROM THE FIELD</p><h2>Field gallery<span class="heading-period">.</span></h2><p>Original practical photographs will be added here with captions and photographer credits.</p></div><span class="section-index">02 / OBSERVE</span></div>
-      <div class="gallery-preview"><img src="assets/images/chapters/ENT-001/fig-5-completed-trap.webp" alt="Completed pitfall trap"><img src="assets/images/chapters/ENT-001/fig-1-trap-structure.webp" alt="Pitfall trap structure diagram"><div class="gallery-placeholder"><span>Next photo</span><strong>Your field photo goes here</strong></div></div>
+
+    <section id="about" class="about-band">
+      <div class="section-shell about-grid">
+        <div>
+          <p class="eyebrow">WHY ArthroVerse</p>
+          <h2>Not just an archive.<br><em>A field guide that grows.</em></h2>
+        </div>
+        <div>
+          <p>ArthroVerse is planned as a structured digital textbook for the Entomology course. Each chapter brings together scientific background, practical documentation, observations, figures and references in a consistent reading experience.</p>
+          <p>The collection will expand gradually as student submissions are checked, formatted and approved for publication.</p>
+          <a class="text-link light-link" href="README.md">Read the project guide ↗</a>
+        </div>
+      </div>
     </section>
-    <section id="resources" class="resources-band"><div class="section-shell"><p class="eyebrow">LEARN WITH CONFIDENCE</p><h2>Useful learning resources.</h2><div class="resource-grid"><article><span>01</span><h3>Glossary</h3><p>Understand key entomological terms used throughout the chapters.</p></article><article><span>02</span><h3>References</h3><p>Explore books, peer-reviewed papers and trusted technical guidance.</p></article><article><span>03</span><h3>Field safety</h3><p>Follow approved safety, specimen-handling and environmental practices.</p></article></div></div></section>
-    <section id="credits" class="section-shell section-block credits-section"><div class="section-heading"><div><p class="eyebrow">PEOPLE BEHIND THE RESOURCE</p><h2>Academic guidance & credits<span class="heading-period">.</span></h2><p>Names, designations and biographies must be confirmed and approved before public release.</p></div><span class="section-index">03 / CREDITS</span></div>
-      <div class="credit-grid"><article class="credit-card"><p class="eyebrow">UNDER ACADEMIC SUPERVISION</p><h3>[Course Teacher's Full Name]</h3><p>[Academic designation] · [Department], [Institution]</p><small>This educational repository is developed with the permission and academic guidance of the course teacher. Replace this text with the approved acknowledgement.</small></article><article class="credit-card"><p class="eyebrow">STUDENT DEVELOPMENT TEAM</p><h3>Built by students, for learning.</h3><p>[Member names and roles to be added]</p><small>Add each member's verified contribution: project lead, UI/UX, front-end development, content and quality assurance.</small></article></div>
+
+    <section id="resources" class="resources-band">
+      <div class="section-shell">
+        <p class="eyebrow">LEARN WITH CONFIDENCE</p>
+        <h2>Useful learning resources.</h2>
+        <div class="resource-grid">
+          <article>
+            <span>01</span>
+            <h3>Glossary</h3>
+            <p>Understand key entomological terms used throughout the chapters.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>References</h3>
+            <p>Explore books, peer-reviewed papers and trusted technical guidance.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Field safety</h3>
+            <p>Follow approved safety, specimen-handling and environmental practices.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+<section id="credits" class="section-shell section-block credits-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">PEOPLE BEHIND THE RESOURCE</p>
+          <h2>Academic guidance &amp; credits<span class="heading-period">.</span></h2>
+          <p>Names, designations and biographies must be confirmed and approved before public release.</p>
+        </div>
+        <span class="section-index">02 / CREDITS</span>
+      </div>
+
+      <div class="credit-grid">
+        <article class="credit-card">
+          <div class="credit-profile">
+            <img class="credit-avatar" src="assets/images/credits/dr-chandra-kanta-dash.png" alt="Portrait of Dr. Chandra Kanta Dash">
+            <div>
+              <p class="eyebrow">UNDER ACADEMIC SUPERVISION</p>
+              <h3>Dr. Chandra Kanta Dash</h3>
+              <p>Professor, Department of Entomology, Sylhet Agricultural University</p>
+            </div>
+          </div>
+          <small>This educational repository is developed with the permission and academic guidance of the course teacher.</small>
+        </article>
+
+        <article class="credit-card">
+          <p class="eyebrow">STUDENT DEVELOPMENT TEAM</p>
+          <h3>Built by students, for learning.</h3>
+          <ul class="credit-team">
+            <li class="credit-member">
+              <img class="credit-avatar credit-avatar--sm" src="assets/images/credits/riyad.png" alt="Portrait of Md Tahrim Kobir Riyad">
+              <span><strong>Md Tahrim Kobir Riyad</strong> — Lead the Project</span>
+            </li>
+            <li class="credit-member">
+              <img class="credit-avatar credit-avatar--sm" src="assets/images/credits/aqib.png" alt="Portrait of KM Ahbab Zaman Aqib">
+              <span><strong>KM Ahbab Zaman Aqib</strong> — Front-end Development</span>
+            </li>
+            <li class="credit-member">
+              <img class="credit-avatar credit-avatar--sm" src="assets/images/credits/arif.png" alt="Portrait of Md Arifur Rahman">
+              <span><strong>Md Arifur Rahman</strong> — Content and Quality Assurance</span>
+            </li>
+          </ul>
+        </article>
+      </div>
     </section>
   </main>
-  <footer class="site-footer"><div class="section-shell footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">E</span><span><strong>ENTO LIBRARY</strong><small>Explore · Learn · Observe · Document</small></span></a><p>Developed as a course learning resource. Academic credits and contributor details are subject to confirmation and consent.</p><a href="https://github.com/" target="_blank" rel="noopener">GitHub repository ↗</a></div><div class="section-shell footer-bottom"><span>© <span id="year"></span> ENTO LIBRARY</span><span>Editorial scientific design · Version 1.0</span></div></footer>
-</body></html>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-inner">
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-mark">E</span>
+        <span>
+          <strong>ENTO LIBRARY</strong>
+          <small>Explore · Learn · Observe · Document</small>
+        </span>
+      </a>
+      <p>Developed as a course learning resource. Academic credits and contributor details are subject to confirmation and consent.</p>
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub repository ↗</a>
+    </div>
+    <div class="section-shell footer-bottom">
+      <span>© <span id="year"></span> ENTO LIBRARY</span>
+      <span>Editorial scientific design · Version 1.0</span>
+    </div>
+  </footer>
+</body>
+</html>
