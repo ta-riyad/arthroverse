@@ -25,9 +25,8 @@ function renderChapter(ch) {
     <div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../index.html#chapters">Chapter Library</a> / ${escapeHTML(ch.id)}</div>
     <p class="chapter-kicker">${escapeHTML(ch.id)} · ${escapeHTML(ch.category || 'ENTOMOLOGY')}</p>
     <h1 class="chapter-title">${escapeHTML(ch.title)}</h1>
-    <p class="chapter-subtitle">A simple ground-level trap with a surprisingly rich ecological story</p>
+    <p class="chapter-subtitle">${escapeHTML(ch.subtitle || ch.summary || "")}</p>
     <p class="chapter-meta"><span>${escapeHTML(ch.category || 'Field guide')}</span><span>•</span><span>Contributor: ${escapeHTML(ch.contributor?.name || 'To be added')}</span><span>•</span><span>Status: ${escapeHTML(status)}</span></p>
-    <div class="chapter-callout"><b>Method at a glance</b><br>Passive sampling · Main targets: ground-active beetles, ants and spiders · Also samples other surface-active arthropods.</div>
     ${ch.sections.map(renderSection).join('')}
     <p class="figure-credit">Image note: Figures are placeholders for original practical photographs or a student-prepared labelled diagram. External images require a source and appropriate permission or licence.</p>`;
   toc.innerHTML = ch.sections.map(section => `<a href="#${escapeHTML(section.id)}">${escapeHTML(section.title)}</a>`).join('');
