@@ -50,15 +50,13 @@
           "A pitfall trap is a container buried in the ground so that its opening is level with the soil surface. When an arthropod walking across the ground encounters the opening, it may fall inside and become trapped.",
           "The method is called passive sampling because the basic trap does not need to attract or chase the organism; it intercepts animals that are already moving through the habitat."
         ],
-        "figures": [
-          {
-            "number": 1,
-            "title": "Basic structure of a pitfall trap",
-            "src": "assets/images/chapters/ENT-001/fig-1-trap-structure.png",
-            "alt": "Labelled side-view diagram of a pitfall trap showing soil surface, flush rim, collection cup, optional funnel, preservative, raised rain cover and a ground-active arthropod.",
-            "caption": "A typical pitfall trap installed at ground level. Funnel, cover and preservative are optional components selected according to the study objective."
-          }
-        ]
+        "figure": {
+          "number": "Figure 1",
+          "title": "Basic structure of a pitfall trap",
+          "image": "assets/images/chapters/ENT-001/fig-1-trap-structure.png",
+          "alt": "Labelled side-view diagram of a pitfall trap showing soil surface, flush rim, collection cup, optional funnel, preservative, raised rain cover and a ground-active arthropod.",
+          "caption": "A typical pitfall trap installed at ground level. Funnel, cover and preservative are optional components selected according to the study objective."
+        }
       },
       {
         "id": "history",
@@ -131,15 +129,13 @@
           "A trowel, forceps, labelled sample vial and waterproof marker.",
           "For comparisons between sites or treatments, use the same container dimensions, materials and design wherever possible."
         ],
-        "figures": [
-          {
-            "number": 2,
-            "title": "Materials used for trap construction",
-            "src": "assets/images/chapters/ENT-001/fig-2-materials.png",
-            "alt": "Selected pitfall-trap container, cover, optional funnel, digging tool, forceps and labelled sample vial arranged together.",
-            "caption": "Materials selected for constructing the pitfall trap."
-          }
-        ]
+        "figure": {
+          "number": "Figure 2",
+          "title": "Materials used for trap construction",
+          "image": "assets/images/chapters/ENT-001/fig-2-materials.png",
+          "alt": "Selected pitfall-trap container, cover, optional funnel, digging tool, forceps and labelled sample vial arranged together.",
+          "caption": "Materials selected for constructing the pitfall trap."
+        }
       },
       {
         "id": "installation",
@@ -155,23 +151,23 @@
         ],
         "figures": [
           {
-            "number": 3,
+            "number": "Figure 3",
             "title": "Preparing and placing the container",
-            "src": "assets/images/chapters/ENT-001/fig-3-installation.png",
+            "image": "assets/images/chapters/ENT-001/fig-3-installation.png",
             "alt": "A hole being prepared and a collection container positioned in the soil.",
             "caption": "The container is placed securely in the soil before its rim is levelled."
           },
           {
-            "number": 4,
+            "number": "Figure 4",
             "title": "Correct soil-level installation",
-            "src": "assets/images/chapters/ENT-001/fig-4-flush-rim.png",
+            "image": "assets/images/chapters/ENT-001/fig-4-flush-rim.png",
             "alt": "Close side view showing the trap rim exactly level with the surrounding soil.",
             "caption": "A flush rim allows ground-active arthropods to walk into the opening; a raised rim can prevent entry."
           },
           {
-            "number": 5,
+            "number": "Figure 5",
             "title": "Completed pitfall trap",
-            "src": "assets/images/chapters/ENT-001/fig-5-completed-trap.png",
+            "image": "assets/images/chapters/ENT-001/fig-5-completed-trap.png",
             "alt": "Completed pitfall trap viewed from above and side, including its raised protective cover.",
             "caption": "The completed trap is accessible to ground-active arthropods while the cover reduces rain and debris entering the container."
           }
@@ -213,15 +209,13 @@
             ]
           ]
         },
-        "figures": [
-          {
-            "number": 6,
-            "title": "Pitfall trap in its sampling habitat",
-            "src": "assets/images/chapters/ENT-001/fig-6-field-habitat.png",
-            "alt": "Wide field photograph showing an installed pitfall trap and its surrounding sampling habitat.",
-            "caption": "Field placement of pitfall traps within the selected sampling habitat."
-          }
-        ]
+        "figure": {
+          "number": "Figure 6",
+          "title": "Pitfall trap in its sampling habitat",
+          "image": "assets/images/chapters/ENT-001/fig-6-field-habitat.png",
+          "alt": "Wide field photograph showing an installed pitfall trap and its surrounding sampling habitat.",
+          "caption": "Field placement of pitfall traps within the selected sampling habitat."
+        }
       },
       {
         "id": "effectiveness",
@@ -231,61 +225,49 @@
           "Pitfall traps can collect large numbers of ground-active arthropods and are especially useful when researchers want to compare catches across similar habitats or sampling periods. They operate between inspections, can collect nocturnal as well as daytime-active species, and are inexpensive enough to use in replicated surveys.",
           "However, capture is not automatic: an animal must move close to the opening, fail to avoid it, fall inside and remain there until the trap is checked."
         ],
-        "subsections": [
-          {
-            "title": "What do published capture figures tell us?",
-            "paragraphs": [
-              "A review by Skvarla, Larson and Dowling (2014), summarising earlier experimental work, reports that capture probability differs sharply among taxa. Gerlach et al. (2009) found that, on average, about 28% of arthropods that encountered a trap were captured. Across the taxa examined, the reported value ranged from less than 5% for the millipede Enantiulus nanus to about 70% for the ground beetle Pterostichus burmeisteri. In a separate study, Luff (1975) reported that approximately 75% of Carabidae encountering the edge of a pitfall trap were collected."
+        "subheading": "What do published capture figures tell us?",
+        "extraParagraph": "A review by Skvarla, Larson and Dowling (2014), summarising earlier experimental work, reports that capture probability differs sharply among taxa. Gerlach et al. (2009) found that, on average, about 28% of arthropods that encountered a trap were captured. Across the taxa examined, the reported value ranged from less than 5% for the millipede Enantiulus nanus to about 70% for the ground beetle Pterostichus burmeisteri. In a separate study, Luff (1975) reported that approximately 75% of Carabidae encountering the edge of a pitfall trap were collected.",
+        "table": {
+          "headers": [
+            "Published observation",
+            "Reported value",
+            "What the number means"
+          ],
+          "rows": [
+            [
+              "Gerlach et al. (2009): average across taxa",
+              "About 28%",
+              "Average proportion of arthropods observed encountering a trap that were captured in that study."
             ],
-            "table": {
-              "headers": [
-                "Published observation",
-                "Reported value",
-                "What the number means"
-              ],
-              "rows": [
-                [
-                  "Gerlach et al. (2009): average across taxa",
-                  "About 28%",
-                  "Average proportion of arthropods observed encountering a trap that were captured in that study."
-                ],
-                [
-                  "Gerlach et al. (2009): Enantiulus nanus (millipede)",
-                  "Less than 5%",
-                  "A low species-specific capture proportion; many individuals avoided or were not retained by the trap."
-                ],
-                [
-                  "Gerlach et al. (2009): Pterostichus burmeisteri (ground beetle)",
-                  "About 70%",
-                  "A much higher species-specific capture proportion under that study's conditions."
-                ],
-                [
-                  "Luff (1975): Carabidae",
-                  "About 75%",
-                  "Proportion of carabids encountering the trap edge that were collected in that study."
-                ]
-              ]
-            },
-            "note": "These percentages are not the percentage of all insects in a field that will be caught or killed. They refer to defined encounter/capture observations in particular studies. They cannot be transferred directly to a different habitat, species or trap design."
-          },
-          {
-            "title": "Why do catches differ?",
-            "items": [
-              "Movement and activity: fast-moving, actively foraging or mate-searching animals may encounter traps more often.",
-              "Trap avoidance and escape: some species detect the rim, climb out or behave differently after previous capture.",
-              "Body size and morphology: size, walking speed, claws and adhesive structures can influence entry and escape.",
-              "Weather and habitat: temperature, rainfall, soil moisture, vegetation and litter change movement patterns.",
-              "Trap design: opening diameter, depth, colour, material, funnel, cover and preservative can change which species are caught."
+            [
+              "Gerlach et al. (2009): Enantiulus nanus (millipede)",
+              "Less than 5%",
+              "A low species-specific capture proportion; many individuals avoided or were not retained by the trap."
+            ],
+            [
+              "Gerlach et al. (2009): Pterostichus burmeisteri (ground beetle)",
+              "About 70%",
+              "A much higher species-specific capture proportion under that study's conditions."
+            ],
+            [
+              "Luff (1975): Carabidae",
+              "About 75%",
+              "Proportion of carabids encountering the trap edge that were collected in that study."
             ]
-          },
-          {
-            "title": "Activity-density: the key concept",
-            "paragraphs": [
-              "A pitfall catch reflects both the number of organisms present and how actively they move during the sampling period. This combined measure is called activity-density. A higher catch may mean more individuals are present, but it may also mean that individuals are moving more. Therefore, pitfall catches should not automatically be reported as absolute population density."
-            ],
-            "note": "Report individuals per trap per day (or another clearly defined trap-time unit), together with trap design, sampling duration, habitat and weather. Use the same protocol when comparing sites."
-          }
-        ]
+          ]
+        },
+        "note": "These percentages are not the percentage of all insects in a field that will be caught or killed. They refer to defined encounter/capture observations in particular studies. They cannot be transferred directly to a different habitat, species or trap design.",
+        "subheading2": "Why do catches differ?",
+        "list2": [
+          "Movement and activity: fast-moving, actively foraging or mate-searching animals may encounter traps more often.",
+          "Trap avoidance and escape: some species detect the rim, climb out or behave differently after previous capture.",
+          "Body size and morphology: size, walking speed, claws and adhesive structures can influence entry and escape.",
+          "Weather and habitat: temperature, rainfall, soil moisture, vegetation and litter change movement patterns.",
+          "Trap design: opening diameter, depth, colour, material, funnel, cover and preservative can change which species are caught."
+        ],
+        "subheading3": "Activity-density: the key concept",
+        "extraParagraph2": "A pitfall catch reflects both the number of organisms present and how actively they move during the sampling period. This combined measure is called activity-density. A higher catch may mean more individuals are present, but it may also mean that individuals are moving more. Therefore, pitfall catches should not automatically be reported as absolute population density.",
+        "note2": "Report individuals per trap per day (or another clearly defined trap-time unit), together with trap design, sampling duration, habitat and weather. Use the same protocol when comparing sites."
       },
       {
         "id": "mortality",
@@ -359,15 +341,13 @@
           "Inspect live-capture traps frequently and minimise non-target capture and specimen damage.",
           "Record missing, flooded, disturbed or damaged traps rather than silently excluding them."
         ],
-        "figures": [
-          {
-            "number": 7,
-            "title": "Sample retrieval and specimen handling",
-            "src": "assets/images/chapters/ENT-001/fig-7-sample-retrieval.png",
-            "alt": "A collected sample being transferred into a labelled vial with trap ID and collection date.",
-            "caption": "Collected sample labelled with trap ID and collection date. Omit this figure if no actual sampling was performed."
-          }
-        ]
+        "figure": {
+          "number": "Figure 7",
+          "title": "Sample retrieval and specimen handling",
+          "image": "assets/images/chapters/ENT-001/fig-7-sample-retrieval.png",
+          "alt": "A collected sample being transferred into a labelled vial with trap ID and collection date.",
+          "caption": "Collected sample labelled with trap ID and collection date. Omit this figure if no actual sampling was performed."
+        }
       },
       {
         "id": "glossary",
