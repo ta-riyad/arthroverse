@@ -11,10 +11,6 @@ a{color:var(--morpho)}img{max-width:100%;height:auto}:focus-visible{outline:3px 
 .brand{display:flex;gap:10px;align-items:center}.brand small{display:block;font-size:.72rem;opacity:.75}
 .brand-mark{font-size:0;width:38px;height:38px;border-radius:50%;background:var(--amber);display:grid;place-items:center}.brand-mark::after{content:'🪲';font-size:21px}
 .primary-nav{display:flex;gap:22px}.menu-toggle{display:none}
-.hero{position:relative;background:radial-gradient(circle at 75% 30%,#1d4a55,var(--night) 60%);color:#fff;overflow:hidden;min-height:78vh;display:grid;align-items:center}
-.hero canvas{position:absolute;inset:0;width:100%;height:100%}
-.hero-copy{position:relative;width:min(1140px,92%);margin:auto;pointer-events:none}.hero-copy a{pointer-events:auto}
-.hero h1{font-size:clamp(2.8rem,8vw,6rem);max-width:11ch}.hero p{max-width:46ch}
 .btn{display:inline-block;background:var(--amber);color:var(--night);padding:13px 24px;border:0;border-radius:40px;font:700 1rem 'Atkinson Hyperlegible';text-decoration:none;cursor:pointer}
 .drawer{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px;padding:16px;background:#b98d5c;border:12px solid #4a2f1d;border-radius:8px}
 .drawer>*{aspect-ratio:1;display:grid;place-items:center;background:#f7f1e3;font-size:.75rem;color:#8b8574;border-radius:3px;text-decoration:none}
@@ -31,4 +27,6 @@ input,select{font:inherit;padding:11px 14px;border:2px solid var(--line);border-
 .site-footer,.reader-footer{background:var(--night);color:#fff;padding:32px 0}
 @media(max-width:760px){.menu-toggle{display:block}.primary-nav{display:none;width:100%;flex-direction:column;gap:8px;padding-top:10px}.primary-nav.open{display:flex}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-.hero{min-height:88vh}.hero-copy{text-shadow:0 2px 14px #000c}
+.hero{background:var(--night);color:#fff}
+.hero canvas{display:block;width:100%;aspect-ratio:2576/1088;min-height:400px;cursor:pointer}
+.hero-copy{width:min(1140px,92%);margin:auto;padding:26px 0 36px}.hero h1{font-size:clamp(2rem,5vw,3.8rem)}
