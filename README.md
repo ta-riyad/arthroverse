@@ -33,18 +33,5 @@ python3 -m http.server 8000
 Open `http://localhost:8000`.
 
 
-## Add a new topic later
-The chapter system is JSON-driven. You do not need to create a new HTML page for every chapter.
-
-1. Copy `data/chapter-template.json`.
-2. Add the new object to the array in `data/chapters.json` (keep the surrounding `[` and `]`, and separate objects with commas).
-3. Assign the next unique ID: `ENT-002`, `ENT-003` … up to `ENT-076`.
-4. Create a folder: `assets/images/chapters/ENT-002/`.
-5. Put the chapter's image files in that folder. Use descriptive names such as `cover.webp`, `fig-1-trap-design.webp`, `fig-2-field-setup.webp`.
-6. Update each figure's `image`, `alt`, `caption` and `placeholder` values in the JSON.
-7. Add the chapter category to `data/categories.json` if it is a genuinely new approved category. The current category dropdown is populated from the chapters already in the library.
-8. Preview locally, check all links/images and verify the chapter opens from the homepage.
-9. Change `reviewStatus` to `published` only after the required review and approval. Until then use `draft`, `submitted`, `under-review` or `revision-required`.
-
-
-
+## Add a new topic
+See [ADD-A-CHAPTER.md](ADD-A-CHAPTER.md).
