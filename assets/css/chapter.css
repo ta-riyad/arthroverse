@@ -12,12 +12,29 @@ details{border:2px solid var(--line);border-radius:10px;padding:12px 16px;margin
 .chapter-pagination{display:flex;justify-content:space-between;gap:14px;margin:24px 0}
 .lightbox{position:fixed;inset:0;z-index:50;background:#000e;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px}.lightbox img{max-height:80vh}.lightbox-close{position:absolute;top:12px;right:16px;font-size:2rem;background:none;border:0;color:#fff}
 @media(max-width:760px){.reader-layout{display:block}.reader-sidebar{position:static}}
-.reader-layout{width:min(1320px,96%)}
-.book{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:100%;height:min(76vh,780px);min-height:440px;padding:14px;perspective:2400px;background:linear-gradient(135deg,#1f5a43,#0b3326);border-radius:14px;box-shadow:0 30px 50px #0006,0 6px 0 #d9cfb4,0 9px 0 #0b3326}
-.book .page{display:none;grid-row:1;min-height:0;min-width:0;overflow:auto;margin:0;border-radius:3px;background:#fbf7ea;padding:28px clamp(16px,2.6vw,36px)}
-.book .page.left{display:block;grid-column:1;box-shadow:inset -28px 0 32px -28px #0007}.book .page.right{display:block;grid-column:2;box-shadow:inset 28px 0 32px -28px #0007}
-.book .cover{background:radial-gradient(circle at 50% 30%,#1d6f5a,#0b3326);color:#fdf1d3}.cover a{color:#f2a81d}
-.leaf{position:absolute;top:14px;bottom:14px;z-index:5;transform-style:preserve-3d}
-.book .page.face{display:block;position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 0 30px #0005}.book .page.back{transform:rotateY(180deg)}
-.book-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:22px 0}.book-nav button:disabled{opacity:.35}
-@media(max-width:760px){.book{grid-template-columns:1fr;height:72vh}.book .page.left{box-shadow:none}}
+.reader-page{background:radial-gradient(ellipse at 50% 0,#4a3526,#1c120c 75%) fixed;color:#2b2016}
+.reader-layout{width:min(1400px,96%);margin:18px auto}.reader-sidebar,.book-nav,.chapter-pagination{color:#eadcc0}.reader-sidebar a{color:inherit}.chapter-pagination a{color:#e8c170}
+.book{--l:4px;--r:18px;position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:100%;height:clamp(460px,calc(100vh - 185px),820px);padding:18px 26px 28px;perspective:2600px;font:17px/1.55 'EB Garamond',Georgia,serif;color:#2b2016;
+background:linear-gradient(90deg,transparent 48%,#0007 50%,transparent 52%),repeating-radial-gradient(circle at 30% 20%,#0000 0 2px,#0000001c 3px 4px),linear-gradient(135deg,#6a2a1d,#32110b);border-radius:10px 18px 18px 10px;box-shadow:inset 0 0 0 2px #0008,inset 0 0 0 7px #b98b3e55,0 35px 60px #000a}
+.book>.page{grid-row:1;position:relative;min-width:0;min-height:0}
+.page{height:100%;box-sizing:border-box;overflow:hidden;padding:30px 38px 42px;background:radial-gradient(circle at 12% 88%,#9b6a2c22,#0000 18%),radial-gradient(circle at 85% 8%,#9b6a2c1f,#0000 14%),radial-gradient(ellipse at center,#f7ecd0 55%,#dfc995)}
+.page.left{box-shadow:inset -34px 0 34px -26px #3a210c99;border-radius:6px 0 0 6px}.page.right,.page.single{box-shadow:inset 34px 0 34px -26px #3a210c99;border-radius:0 6px 6px 0}
+.book>.left{box-shadow:inset -34px 0 34px -26px #3a210c99,calc(-1 * var(--l)) 4px 0 -1px #cdb887,calc(-1 * var(--l) - 2px) 6px 0 -1px #8d7648}
+.book>.right,.book>.single{box-shadow:inset 34px 0 34px -26px #3a210c99,var(--r) 4px 0 -1px #cdb887,calc(var(--r) + 2px) 6px 0 -1px #8d7648}
+.book>.page::after{content:'';position:absolute;left:0;right:0;bottom:-10px;height:10px;background:repeating-linear-gradient(#e6d5aa 0 1px,#9c8456 1px 2px)}
+.window{width:100%;height:100%;overflow:hidden;position:relative}.flow{column-gap:60px;column-fill:auto;overflow-wrap:anywhere;hyphens:auto}
+.flow>section{break-before:column;background:none;padding:0;margin:0;overflow:visible;border-radius:0}.flow>section:first-child{break-before:auto}
+.flow h2,.flow h3{font-family:'EB Garamond',Georgia,serif;color:#5a1f12;break-after:avoid}.flow h2{font-size:1.65em;border-bottom:3px double #8a6a35;margin-top:0;padding-bottom:6px}
+.flow p{margin:0 0 .7em;text-align:justify;orphans:2;widows:2}.flow>section>h2+p::first-letter{float:left;font-size:3.1em;line-height:.85;padding:3px 7px 0 0;color:#6a2a1d}
+.flow figure{margin:8px 0;break-inside:avoid;text-align:center}.flow figure img{max-height:calc(var(--h) * .52);object-fit:contain;border:1px solid #8a6a35;padding:4px;background:#fffaf0;border-radius:2px}.flow figcaption{font-size:.86em;font-style:italic}
+.flow table{font-size:.82em}.flow tr,.flow li,.flow .chapter-note,.flow .chapter-callout,.flow summary{break-inside:avoid}.flow th{background:#d9c28e66}.flow th,.flow td{border-color:#8a6a3588;padding:4px 6px}
+.flow a{color:#6a2a1d}.flow .chapter-note,.flow .chapter-callout{background:#e8d29c66}
+.cover{text-align:center;border:4px double #8a6a35;height:100%;box-sizing:border-box;padding:6% 8%;overflow:hidden}.cover .chapter-title{font:600 clamp(1.7rem,3.6vw,2.9rem)/1.1 'EB Garamond',serif;color:#5a1f12}.cover p{text-align:center}
+.folio{position:absolute;bottom:12px;left:0;right:0;text-align:center;font-style:italic;color:#7a6037}
+.ribbon{position:absolute;left:calc(50% + 12px);bottom:-22px;width:16px;height:74px;background:linear-gradient(90deg,#7c1414,#b32b24,#7c1414);clip-path:polygon(0 0,100% 0,100% 100%,50% 84%,0 100%);z-index:2}
+.leaf{position:absolute;top:18px;bottom:28px;z-index:5;transform-style:preserve-3d;pointer-events:none;width:0}.leaf.two{left:50%}.leaf.one{left:26px}
+.strip{position:absolute;top:0;height:100%;transform-origin:left;transform-style:preserve-3d}
+.face{position:absolute;top:0;bottom:0;left:0;right:-1px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}.face.back{transform:rotateY(180deg)}
+.face>.page{position:absolute;top:0;border-radius:0}.face::after{content:'';position:absolute;inset:0;background:#3a210c;opacity:var(--sh,0)}
+.book-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:36px 0 12px}.book-nav button:disabled{opacity:.35}
+@media(max-width:760px){.book{grid-template-columns:1fr;height:calc(100vh - 170px);padding:12px 24px 24px 12px}.page{padding:20px 20px 36px}.leaf.one{left:12px;top:12px;bottom:24px}.ribbon{left:70%}}

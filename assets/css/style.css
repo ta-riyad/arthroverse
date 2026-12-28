@@ -30,3 +30,19 @@ input,select{font:inherit;padding:11px 14px;border:2px solid var(--line);border-
 .hero{background:var(--night);color:#fff}
 .hero canvas{display:block;width:100%;aspect-ratio:2576/1088;min-height:400px;cursor:pointer}
 .hero-copy{width:min(1140px,92%);margin:auto;padding:26px 0 36px}.hero h1{font-size:clamp(2rem,5vw,3.8rem)}
+
+/* Field-journal finish */
+:root{--paper:#f0f2e8;--ink:#17251c;--amber:#e9a526}
+h1,h2,h3{letter-spacing:-.02em;text-wrap:balance}
+.site-header{background:#081c24ee;backdrop-filter:blur(12px);box-shadow:0 1px 0 #e9a52666,0 8px 30px #0003}
+.primary-nav a{padding:4px 0;background:linear-gradient(var(--amber),var(--amber)) 0 100%/0 2px no-repeat;transition:background-size .25s}.primary-nav a:hover{background-size:100% 2px}
+.hero{position:relative}.hero canvas{height:calc(100vh - 62px);max-height:820px;aspect-ratio:auto}
+.hero-copy{position:absolute;left:0;right:0;top:24px;pointer-events:none;text-align:center;text-shadow:0 2px 14px #000c}
+.hero-copy h1{margin:0 auto;padding:10px 0;background:radial-gradient(closest-side,#06202acc,#06202a00)}.hero-copy p{margin:0 0 14px;font-weight:700}.hero .btn{pointer-events:auto;text-shadow:none}
+.btn{box-shadow:0 4px 0 #9b6a10,0 10px 22px #0003;transition:transform .15s,box-shadow .15s}.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #9b6a10}
+.drawer{border-image:linear-gradient(135deg,#6b4427,#2f1a0d,#7a5130) 1;box-shadow:0 24px 40px #0004,inset 0 4px 18px #0007;background:repeating-linear-gradient(92deg,#b98d5c 0 7px,#b08251 7px 9px)}
+.chapter-card{box-shadow:0 2px 0 var(--line),0 14px 30px #0e3b2a14;transition:transform .25s,box-shadow .25s}.chapter-card:hover{transform:translateY(-5px);box-shadow:0 22px 40px #0e3b2a2e}
+.about-band{background:radial-gradient(circle at 15% 0,#16805f,#093528 70%)}
+.resource-grid article,.credit-card{border:1px solid var(--line);box-shadow:0 14px 34px #0e3b2a12}
+.credit-avatar{border:3px solid #fff;box-shadow:0 0 0 2px var(--amber)}
+@media(max-width:760px){.hero canvas{height:78vh;min-height:520px}}
