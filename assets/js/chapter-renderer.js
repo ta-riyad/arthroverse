@@ -27,8 +27,7 @@ function renderChapter(ch) {
     <h1 class="chapter-title">${escapeHTML(ch.title)}</h1>
     <p class="chapter-subtitle">${escapeHTML(ch.subtitle || ch.summary || "")}</p>
     <p class="chapter-meta"><span>${escapeHTML(ch.category || 'Field guide')}</span><span>•</span><span>Contributor: ${escapeHTML(ch.contributor?.name || 'To be added')}</span><span>•</span><span>Status: ${escapeHTML(status)}</span></p>
-    ${ch.sections.map(renderSection).join('')}
-    <p class="figure-credit">Image note: Figures are placeholders for original practical photographs or a student-prepared labelled diagram. External images require a source and appropriate permission or licence.</p>`;
+    ${ch.sections.map(renderSection).join('')}`;
   toc.innerHTML = ch.sections.map(section => `<a href="#${escapeHTML(section.id)}">${escapeHTML(section.title)}</a>`).join('');
   renderPagination();
   observeSections();
@@ -61,7 +60,6 @@ function renderTable(headers, rows) {
 function renderFigure(fig) {
   return `<figure class="figure-card">
     <img class="chapter-figure-image" src="../${escapeHTML(fig.image || '')}" alt="${escapeHTML(fig.alt || fig.title)}" loading="lazy">
-    <div class="figure-placeholder" hidden><div><strong>${escapeHTML(fig.number)} · ${escapeHTML(fig.title)}</strong><small>${escapeHTML(fig.placeholder || 'Add the original figure file at the image path shown in the chapter JSON.')}</small><small style="margin-top:10px">IMAGE PATH: ${escapeHTML(fig.image || 'Add image path in chapter JSON')}</small></div></div>
     <figcaption><b>${escapeHTML(fig.number)}. ${escapeHTML(fig.title)}.</b> ${escapeHTML(fig.caption || '')}</figcaption>
   </figure>`;
 }
@@ -94,8 +92,7 @@ function setupLightbox() {
   const lightbox = document.querySelector('#image-lightbox');
   document.querySelectorAll('.figure-card img').forEach(img => {
     img.addEventListener('error', () => {
-      img.hidden = true;
-      img.nextElementSibling.hidden = false;
+      img.closest('.figure-card').hidden = true;
     }, { once: true });
     img.addEventListener('click', () => {
       if (img.hidden) return;
