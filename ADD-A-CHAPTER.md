@@ -7,5 +7,5 @@
 3. For a Word file, you can add `info.txt` with lines such as `title:`, `category:`, `summary:`, `contributor:`, `status:`.
 4. On GitHub open the `library` folder → **Add file → Upload files** → drag the whole folder → **Commit**.
 
-The site rebuilds by itself. Check the **Actions** tab for progress. Photos are resized automatically (PNG, JPG, WebP).
+The site rebuilds by itself. Check the **Actions** tab for progress. Use PNG pictures; they are published exactly as uploaded. JPG or WebP pictures are converted to PNG. Keep file names free of spaces (e.g. `fig-1-trap.png`).
 Write `Q:` and `A:` lines to make click-to-reveal revision cards.

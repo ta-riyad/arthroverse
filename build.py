@@ -6,15 +6,17 @@ shutil.rmtree(out, ignore_errors=True)
 shutil.copytree(root, out, ignore=shutil.ignore_patterns('_site','library','.git*','*.py','.DS_Store'))
 chapters = {c['id']: c for c in json.loads((root/'data/chapters.json').read_text('utf-8'))}
 
-def shrink(src, dest):
-    im = Image.open(src); im.thumbnail((1600,1600)); im.save(dest.with_suffix('.webp'), quality=82)
-    return dest.with_suffix('.webp').name
+def to_png(src, folder):
+    if src.suffix.lower() == '.png':
+        return shutil.copy(src, folder/src.name).name
+    Image.open(src).save(folder/(src.stem+'.png'))
+    return src.stem+'.png'
 
 for folder in sorted((root/'library').glob('ENT-*')):
     m = re.match(r'(ENT-\d+)-?(.*)', folder.name); cid, slug = m[1], m[2]
     img = out/'assets/images/chapters'/cid; img.mkdir(parents=True, exist_ok=True)
     web = f'../assets/images/chapters/{cid}/'
-    names = {f.name: shrink(f, img/f.name) for f in folder.iterdir() if f.suffix.lower() in ('.png','.jpg','.jpeg','.webp')}
+    names = {f.name: to_png(f, img) for f in folder.iterdir() if f.suffix.lower() in ('.png','.jpg','.jpeg','.webp')}
     meta = {'title': slug.replace('-',' ').title(), 'category': 'Field Sampling Methods', 'summary': '', 'contributor': '', 'status': 'draft'}
     info = folder/'info.txt'
     text = info.read_text('utf-8-sig') if info.exists() else ''
@@ -30,7 +32,7 @@ for folder in sorted((root/'library').glob('ENT-*')):
         def picture(image):
             count.append(1); tmp = img/f'doc-{len(count)}.tmp'
             with image.open() as f: tmp.write_bytes(f.read())
-            name = shrink(tmp, tmp); tmp.unlink(); return {'src': web+name}
+            name = tmp.with_suffix('.png').name; Image.open(tmp).save(img/name); tmp.unlink(); return {'src': web+name}
         with docx.open('rb') as f:
             html = mammoth.convert_to_html(f, convert_image=mammoth.images.img_element(picture)).value
     else:
