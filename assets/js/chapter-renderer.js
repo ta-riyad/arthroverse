@@ -19,7 +19,7 @@ async function initReader() {
   }
 }
 function renderChapter(ch) {
-  document.title = `${ch.title} — ENTO LIBRARY`;
+  document.title = `${ch.title} — ArthroVerse`;
   const status = ch.reviewStatus || 'draft';
   contentRoot.innerHTML = `
     <div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../index.html#chapters">Chapter Library</a> / ${escapeHTML(ch.id)}</div>
@@ -32,9 +32,17 @@ function renderChapter(ch) {
   renderPagination();
   observeSections();
   setupLightbox();
+  const b = contentRoot.appendChild(document.createElement('button'));
+  b.className = 'btn';
+  let done = [];
+  try { done = JSON.parse(localStorage.getItem('studied')) || []; } catch {}
+  const label = () => b.textContent = done.includes(ch.id) ? 'Studied ✓ (undo)' : 'Mark as studied';
+  b.onclick = () => { done = done.includes(ch.id) ? done.filter(i => i !== ch.id) : [...done, ch.id]; try { localStorage.setItem('studied', JSON.stringify(done)); } catch {} label(); };
+  label();
 }
 function renderSection(section) {
   let body = '';
+  if (section.type === 'html') body = section.content;
   if (section.type === 'callout') body = `<div class="chapter-callout">${escapeHTML(section.content)}</div>`;
   if (section.type === 'paragraphs') body = (section.content || []).map(p => `<p>${escapeHTML(p)}</p>`).join('');
   if (section.type === 'list') body = `<ul>${(section.items || []).map(item => `<li>${escapeHTML(item)}</li>`).join('')}</ul>`;
@@ -90,14 +98,14 @@ function observeSections() {
 }
 function setupLightbox() {
   const lightbox = document.querySelector('#image-lightbox');
-  document.querySelectorAll('.figure-card img').forEach(img => {
+  document.querySelectorAll('.figure-card img, .chapter-section img').forEach(img => {
     img.addEventListener('error', () => {
-      img.closest('.figure-card').hidden = true;
+      (img.closest('.figure-card') || img).hidden = true;
     }, { once: true });
     img.addEventListener('click', () => {
       if (img.hidden) return;
       lightbox.querySelector('img').src = img.src; lightbox.querySelector('img').alt = img.alt;
-      lightbox.querySelector('p').textContent = img.closest('figure').querySelector('figcaption').textContent;
+      lightbox.querySelector('p').textContent = img.closest('figure')?.querySelector('figcaption').textContent || img.alt;
       lightbox.hidden = false;
     });
   });
@@ -108,6 +116,3 @@ function setupLightbox() {
 }
 initReader();
 
-// Ladybird reading progress
-const bug=document.body.appendChild(Object.assign(document.createElement('div'),{className:'bug-bar'}));
-addEventListener('scroll',()=>{const m=document.documentElement.scrollHeight-innerHeight;bug.style.width=(m>0?scrollY/m*100:0)+'%'},{passive:true});

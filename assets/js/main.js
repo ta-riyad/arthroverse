@@ -12,7 +12,7 @@ async function loadLibrary() {
     chapters = await response.json();
     populateCategories(chapters);
     renderChapters();
-    document.querySelector('#chapter-count').textContent = String(chapters.filter(c => c.reviewStatus === 'published').length).padStart(2, '0');
+    renderDrawer();
   } catch (error) {
     results.innerHTML = `<p class="loading">Chapter data could not be loaded. Run this site through GitHub Pages or a local web server. Details: ${escapeHTML(error.message)}</p>`;
   }
@@ -58,3 +58,13 @@ document.addEventListener('keydown', event => {
 });
 document.querySelector('#year').textContent = new Date().getFullYear();
 loadLibrary();
+
+function renderDrawer() {
+  let done = [];
+  try { done = JSON.parse(localStorage.getItem('studied')) || []; } catch {}
+  document.querySelector('#drawer').innerHTML = Array.from({length: 76}, (_, i) => {
+    const id = 'ENT-' + String(i + 1).padStart(3, '0'), ch = chapters.find(c => c.id === id);
+    return ch ? `<a class="${done.includes(id) ? 'done' : ''}" href="chapters/chapter.html?id=${id}" title="${escapeHTML(ch.title)}" aria-label="${escapeHTML(ch.title)}">${['🪲','🦋','🐝','🐜','🦗','🐞'][i % 6]}</a>` : `<span>${i + 1}</span>`;
+  }).join('');
+  document.querySelector('#progress').textContent = `${chapters.length} of 76 topics in the drawer. You have studied ${chapters.filter(c => done.includes(c.id)).length}.`;
+}
