@@ -56,3 +56,24 @@ background:linear-gradient(90deg,transparent 48%,#0007 50%,transparent 52%),repe
 .hc .chapter-title{font:600 clamp(1.8rem,4.5vw,3.4rem)/1.05 'EB Garamond',serif;color:#ffd97a;margin:8px 0}.hc p{margin:2px}.brandline{font-style:italic;font-size:1.25rem}
 .open-cue{margin-top:18px;padding:9px 22px;border-radius:30px;background:#f4c95d;color:#11324f;font-weight:600}
 @media(max-width:760px){.book{padding:12px 30px 24px}.edge.l{left:calc(30px - var(--l))}.edge.r{right:calc(30px - var(--r))}.leaf.one{left:30px}.closed .hardcover{left:5%;width:90%}.hardcover{left:30px;width:calc(100% - 60px)}}
+
+/* Antique leather binding and thick page block */
+.reader-page{background:radial-gradient(ellipse at 50% 20%,#0000,#000b),repeating-linear-gradient(91deg,#4a3222 0 3px,#432c1e 3px 11px,#50372a 11px 13px) fixed}
+.book,.hc{--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.055' numOctaves='5' stitchTiles='stitch'/%3E%3CfeDiffuseLighting surfaceScale='2.6' lighting-color='white'%3E%3CfeDistantLight azimuth='225' elevation='55'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23f)'/%3E%3C/svg%3E")}
+.book{padding:18px 52px 36px;background:var(--grain),#7a4628;background-blend-mode:multiply;box-shadow:inset 0 0 26px #1c0b04,inset 0 0 0 3px #2a1308,0 35px 60px #000b}
+.page{background:radial-gradient(ellipse at center,#fbf5e3 60%,#eadbb6)}
+.edge{top:24px;bottom:28px;background:repeating-linear-gradient(90deg,#0000 0 6px,#5c3f1c66 6px 7px),repeating-linear-gradient(90deg,#f3e6c2 0 2px,#9d8156 2px 3px,#e6d2a4 3px 4px)}
+.edge.l{left:calc(52px - var(--l));border-radius:14px 0 0 14px}.edge.r{right:calc(52px - var(--r));border-radius:0 14px 14px 0}
+.book>.page::after{bottom:-16px;height:16px;background:repeating-linear-gradient(#f3e6c2 0 2px,#9d8156 2px 3px,#e6d2a4 3px 4px)}
+.hc{background:radial-gradient(circle at 18% 82%,#d6a36b33,#0000 22%),radial-gradient(circle at 80% 25%,#1a080066,#0000 35%),linear-gradient(90deg,#0009 0 30px,#ffffff30 32px,#0005 37px,#0000 46px),var(--grain),#6e3a20;background-blend-mode:normal,normal,normal,multiply,normal;color:#e9cf94;text-shadow:0 -1px 1px #000a;
+box-shadow:inset 0 0 40px #160700,inset 0 0 0 16px #0000,inset 0 0 0 18px #b8914d,inset 0 0 0 24px #0000,inset 0 0 0 25px #b8914d88,
+4px 2px 0 #eadab0,6px 3px 0 #8d7044,9px 4px 0 #e6d4a6,11px 5px 0 #8d7044,14px 6px 0 #eadab0,16px 7px 0 #8d7044,19px 8px 0 #dfcb9a,23px 10px 0 #3f1f10,0 35px 60px #000a}
+.hc .chapter-title{color:#f0d597}
+.hc::before,.hc::after{content:'';position:absolute;right:0;width:62px;height:62px;background:linear-gradient(135deg,#f1d38a,#8a6425 45%,#d9b566 70%,#5c3f14);filter:drop-shadow(0 2px 3px #000a)}
+.hc::before{top:0;clip-path:polygon(0 0,100% 0,100% 100%);border-radius:0 18px 0 0}.hc::after{bottom:0;clip-path:polygon(100% 0,100% 100%,0 100%);border-radius:0 0 18px 0}
+.open-cue{background:#d9b566;color:#3a1c0c;text-shadow:none}
+.leaf{bottom:auto;transform-origin:left;will-change:transform}
+.face .page{position:absolute;inset:0;width:100%}.face.back .page{border-radius:6px 0 0 6px}
+.shade,.cast{position:absolute;inset:0;pointer-events:none;opacity:0;will-change:opacity;background:linear-gradient(90deg,#2a1606,#2a160655 35%,#0000 90%)}
+.face.back .shade{transform:scaleX(-1)}.left>.cast{transform:scaleX(-1)}
+@media(max-width:760px){.book{padding:12px 30px 28px}.edge.l{left:calc(30px - var(--l)*.6);width:calc(var(--l)*.6)}.edge.r{right:calc(30px - var(--r)*.6);width:calc(var(--r)*.6)}}
