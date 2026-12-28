@@ -4,7 +4,7 @@
     "serial": 1,
     "title": "Pitfall Traps",
     "slug": "pitfall-traps",
-    "subtitle": "Passive ground-level sampling for epigeic arthropods",
+    "subtitle": "Passive Ground-Level Sampling for Epigeic Arthropods",
     "category": "Field Sampling Methods",
     "summary": "A concise guide to passive ground-level sampling, target organisms, deployment, capture efficiency, and activity-density interpretation.",
     "keywords": [
@@ -28,7 +28,7 @@
         "id": "overview",
         "title": "Method at a glance",
         "type": "callout",
-        "content": "Sampling type: Passive ground-level interception | Primary targets: Ground beetles, ants, and spiders | Secondary targets: Other surface-active arthropods."
+        "content": "Passive ground-level interception. Primary targets: Ground beetles, ants, and spiders. Secondary targets: Other surface-active arthropods."
       },
       {
         "id": "objectives",
@@ -37,9 +37,9 @@
         "items": [
           "Define pitfall trapping as a passive sampling method.",
           "Identify primary and secondary epigeic arthropod targets.",
-          "Standardise trap construction, flush-rim installation, and field metadata.",
+          "Standardize trap construction, flush-rim installation, and field metadata.",
           "Interpret capture rates as activity-density rather than absolute population density.",
-          "Apply best practices to minimise mortality, bias, and non-target bycatch."
+          "Apply best practices to minimize mortality, bias, and non-target bycatch."
         ]
       },
       {
@@ -48,31 +48,31 @@
         "type": "paragraphs",
         "content": [
           "A pitfall trap is a container buried with its rim flush with the soil surface. Moving arthropods encounter the opening, fall inside, and are retained.",
-          "Because the basic design uses no attractant, it is a passive sampling method that intercepts organisms already active on the ground."
+          "Because the basic design incorporates no attractant, it constitutes a passive sampling method that intercepts organisms already active on the ground."
         ],
         "figure": {
           "number": "Figure 1",
           "title": "Basic structure of a pitfall trap",
           "image": "assets/images/chapters/ENT-001/fig-1-trap-structure.png",
           "alt": "Labelled side-view diagram of a pitfall trap showing soil surface, flush rim, collection cup, optional funnel, preservative, raised rain cover, and a ground-active arthropod.",
-          "caption": "Side-view schematic of a ground-level pitfall trap. Funnels, covers, and preservatives are optional components selected according to the study objective."
+          "caption": "Basic structure of a ground-level pitfall trap. Funnels, covers, and preservatives are optional components selected according to the study objective."
         }
       },
       {
         "id": "history",
-        "title": "2. Historical development",
+        "title": "2. Historical Development",
         "type": "paragraphs",
         "content": [
           "Dahl (1896): Conducted early scientific sampling of ground-dwelling fauna using pitfall-type traps.",
           "Hertz (1927): Applied the method systematically to study predatory beetles.",
-          "Barber (1931): Standardised the modern design—a flush-set container with a killing or preserving liquid—for cave insects (still known as a Barber trap).",
-          "Subsequent adaptations introduced rain covers, funnels, and drift fences. Today, pitfall trapping is a global standard in biodiversity surveys, agroecology, and long-term monitoring."
+          "Barber (1931): Standardized the modern design—a flush-set container holding a killing or preserving liquid—for cave insects; this configuration is still referred to as a Barber trap.",
+          "Subsequent adaptations introduced rain covers, funnels, and drift fences. Today, pitfall trapping serves as a global standard in biodiversity surveys, agroecology, and long-term ecological monitoring."
         ],
         "note": "Core Principle: Pitfall traps do not provide an absolute census. They yield a repeatable index of organisms that are both present and active on the soil surface."
       },
       {
         "id": "organisms",
-        "title": "3. Target organisms",
+        "title": "3. Target Organisms",
         "type": "table",
         "headers": [
           "Taxonomic Group",
@@ -108,65 +108,65 @@
           [
             "Other soil-surface arthropods",
             "Springtails, mites, woodlice, millipedes, centipedes, harvestmen, scorpions",
-            "Non-insect arthropods that often form a substantial share of the sample."
+            "Non-insect arthropods that frequently constitute a substantial share of the sample."
           ],
           [
             "Incidental / bycatch",
             "Flying insects, small amphibians, reptiles, small mammals",
-            "Non-target organisms; must be minimised and systematically documented."
+            "Non-target organisms; must be minimized and systematically documented."
           ]
         ],
-        "note": "Taxonomy Note: Spiders, mites, centipedes, and millipedes are arthropods, not insects. Use “ground-dwelling arthropods” for the full catch and reserve “insects” strictly for Insecta."
+        "note": "Taxonomy Note: Spiders, mites, centipedes, and millipedes are arthropods, not insects. Use ground-dwelling arthropods when referring to the full catch and reserve insects strictly for Insecta."
       },
       {
         "id": "materials",
-        "title": "4. Materials required",
+        "title": "4. Materials Required",
         "type": "list",
         "items": [
           "Sturdy cylindrical container (plastic cup or jar).",
-          "Raised rain cover (blocks precipitation and debris without obstructing ground access).",
+          "Raised rain cover (blocks precipitation and falling debris without obstructing ground-level access).",
           "Optional funnel or retention insert, depending on target taxa.",
-          "Preservative solution (wet trap) or no liquid (dry/live-capture trap).",
+          "Preservative solution (for wet traps) or no liquid (for dry/live-capture traps).",
           "Trowel, forceps, labelled sample vials, and waterproof marker.",
-          "Standardise container dimensions, materials, and trap configuration across all sites or treatments."
+          "Standardize container dimensions, materials, and trap configuration across all sites or experimental treatments."
         ],
         "figure": {
           "number": "Figure 2",
           "title": "Trap materials",
           "image": "assets/images/chapters/ENT-001/fig-2-materials.png",
           "alt": "Selected pitfall-trap container, cover, optional funnel, digging tool, forceps, and labelled sample vial arranged together.",
-          "caption": "Standardised components selected for pitfall trap construction and sample collection."
+          "caption": "Standardized components selected for pitfall trap construction and sample collection."
         }
       },
       {
         "id": "installation",
-        "title": "5. Construction and installation",
+        "title": "5. Construction and Installation",
         "type": "list",
         "items": [
-          "Select container: Match diameter and depth to the target arthropod taxa.",
+          "Select container: Match container diameter and depth to the target arthropod taxa.",
           "Excavate: Dig a hole deep enough to seat the container securely without distortion.",
-          "Level rim: Position the rim exactly flush with the surrounding soil; pack soil tightly to eliminate gaps.",
-          "Add inserts or liquid: Fit an optional funnel or retention insert. Add preservative for wet traps, or leave dry for live capture.",
-          "Cover and label: Install a raised rain cover, assign a trap ID, and record coordinates, date, and trap design."
+          "Level rim: Position the rim exactly flush with the surrounding soil surface; pack soil tightly around the exterior to eliminate gaps.",
+          "Add inserts or liquid: Fit an optional funnel or retention insert. Add preservative for wet traps, or leave the container dry for live capture.",
+          "Cover and label: Install a raised rain cover, assign a unique trap ID, and record geographic coordinates, date, and trap design."
         ],
         "figures": [
           {
             "number": "Figure 3",
-            "title": "Container placement",
+            "title": "Container Placement",
             "image": "assets/images/chapters/ENT-001/fig-3-installation.png",
             "alt": "A hole being prepared and a collection container positioned in the soil.",
             "caption": "Hole excavated and container seated prior to rim levelling."
           },
           {
             "number": "Figure 4",
-            "title": "Flush rim installation",
+            "title": "Flush Rim Installation",
             "image": "assets/images/chapters/ENT-001/fig-4-flush-rim.png",
             "alt": "Close side view showing the trap rim exactly level with the surrounding soil.",
             "caption": "Side-view showing the rim level with the soil (a raised rim deters entry)."
           },
           {
             "number": "Figure 5",
-            "title": "Completed trap",
+            "title": "Completed Trap",
             "image": "assets/images/chapters/ENT-001/fig-5-completed-trap.png",
             "alt": "Completed pitfall trap viewed from above and side, including its raised protective cover.",
             "caption": "Installed pitfall trap with raised rain cover in place."
@@ -175,7 +175,7 @@
       },
       {
         "id": "deployment",
-        "title": "6. Field deployment and metadata",
+        "title": "6. Field Deployment and Metadata",
         "type": "paragraphs",
         "content": [
           "Deploy traps systematically within plots or along transects. Maintain identical trap design and sampling effort across all comparison sites to ensure valid inference."
@@ -200,11 +200,11 @@
             ],
             [
               "Exposure",
-              "Installation and retrieval dates/times; inspection intervals."
+              "Installation and retrieval dates and times; inspection intervals."
             ],
             [
               "Field conditions",
-              "Rainfall, soil moisture, vegetation/litter cover, and any disturbances or trap failures."
+              "Rainfall, soil moisture, vegetation and litter cover, and any disturbances or trap failures."
             ]
           ]
         },
@@ -213,17 +213,17 @@
           "title": "Field deployment",
           "image": "assets/images/chapters/ENT-001/fig-6-field-habitat.png",
           "alt": "Wide field photograph showing an installed pitfall trap and its surrounding sampling habitat.",
-          "caption": "Installed pitfall trap within the selected sampling habitat (an optional transect schematic may be included)."
+          "caption": "Installed pitfall trap within the selected sampling habitat (an optional labelled transect schematic may be included)."
         }
       },
       {
         "id": "effectiveness",
-        "title": "7. Effectiveness and activity-density",
+        "title": "7. Effectiveness and Activity-Density",
         "type": "paragraphs",
         "content": [
-          "Pitfall traps operate continuously—sampling both diurnal and nocturnal fauna—and permit cost-effective replication. However, capture is not automatic: an organism must encounter the rim, fail to avoid it, fall in, and remain retained until retrieval."
+          "Pitfall traps operate continuously—sampling both diurnal and nocturnal fauna—and permit cost-effective replication. However, capture is not automatic: an organism must encounter the rim, fail to avoid it, fall into the container, and remain retained until retrieval."
         ],
-        "subheading": "7.1 Published capture rates",
+        "subheading": "7.1 Published Capture Rates",
         "extraParagraph": "Experimental observations demonstrate that capture probability varies markedly among taxa (reviewed in Skvarla et al., 2014):",
         "table": {
           "headers": [
@@ -239,7 +239,7 @@
             ],
             [
               "Gerlach et al. (2009) — Enantiulus nanus (millipede)",
-              "< 5%",
+              "Less than 5%",
               "High trap avoidance or escape rate."
             ],
             [
@@ -254,26 +254,26 @@
             ]
           ]
         },
-        "note": "Interpretation Warning: These figures represent encounter-to-capture probabilities in specific studies—not the percentage of a habitat's total population captured. They cannot be transferred directly across habitats, species, or trap designs.",
-        "subheading2": "7.2 Sources of sampling bias",
+        "note": "Interpretation Warning: These figures represent encounter-to-capture probabilities measured in specific experimental studies—not the percentage of a habitat's total population captured. They cannot be transferred directly across different habitats, species, or trap designs.",
+        "subheading2": "7.2 Sources of Sampling Bias",
         "list2": [
           "Activity: Faster-moving, actively foraging, or mate-searching individuals encounter traps more frequently.",
-          "Avoidance and escape: Rim detection, climbing ability, and behavioural avoidance vary across species.",
-          "Morphology: Body size, leg structure, and adhesive pads influence entry and retention.",
+          "Avoidance and escape: Rim detection, climbing ability, and behavioral avoidance vary across species.",
+          "Morphology: Body size, leg structure, and adhesive pads influence both entry and retention.",
           "Environment: Temperature, precipitation, and leaf-litter density alter surface movement.",
-          "Trap design: Opening diameter, depth, colour, material, cover, and preservative selectively filter taxa."
+          "Trap design: Opening diameter, depth, color, material, cover, and preservative selectively filter taxa."
         ],
-        "subheading3": "7.3 Activity-density",
-        "extraParagraph2": "Pitfall catches measure activity-density—the combined product of local abundance and movement rate. An elevated catch may indicate higher abundance, increased movement, or both. Never report raw pitfall catches as absolute population density.",
-        "note2": "Reporting Standard: Report standardised catches as individuals per trap-day alongside complete details of trap design, sampling duration, habitat, and weather conditions."
+        "subheading3": "7.3 Activity-Density",
+        "extraParagraph2": "Pitfall catches measure activity-density—the combined product of local population abundance and movement rate. An elevated catch may indicate higher abundance, increased movement, or both. Raw pitfall catches must therefore never be reported as absolute population density.",
+        "note2": "Reporting Standard: Report standardized catches as individuals per trap-day alongside complete details of trap design, sampling duration, habitat, and weather conditions."
       },
       {
         "id": "mortality",
-        "title": "8. Mortality: wet vs. dry traps",
+        "title": "8. Mortality: Wet vs. Dry Traps",
         "type": "paragraphs",
         "content": [
           "Specimen mortality depends on trap configuration and inspection frequency; no universal mortality percentage applies to all pitfall designs.",
-          "Minimise non-target bycatch using suitable covers, funnels, or escape structures. Inspect live-capture traps frequently, document all bycatch, and handle and dispose of chemical preservatives per safety protocols."
+          "Minimize non-target bycatch using suitable covers, funnels, or escape structures. Inspect live-capture traps frequently, document all bycatch, and handle and dispose of chemical preservatives in accordance with institutional safety protocols."
         ],
         "table": {
           "headers": [
@@ -284,20 +284,20 @@
           "rows": [
             [
               "Wet (preservative)",
-              "Kills and preserves specimens; liquid formulation affects preservation quality and taxon attraction/repellence.",
+              "Kills and preserves specimens; liquid formulation affects both preservation quality and taxon attraction or repellence.",
               "Taxonomic identification and biodiversity inventories."
             ],
             [
               "Dry (live-capture)",
-              "Intended for live retention, though mortality still occurs via heat, desiccation, flooding, or in-trap predation if unchecked.",
-              "Mark-recapture, behavioural studies, and live release."
+              "Intended for live retention, though mortality still occurs via heat, desiccation, flooding, or in-trap predation if left unchecked.",
+              "Mark-recapture, behavioral studies, and live release."
             ]
           ]
         }
       },
       {
         "id": "pros-cons",
-        "title": "9. Advantages and limitations",
+        "title": "9. Advantages and Limitations",
         "type": "table",
         "headers": [
           "Advantages",
@@ -317,38 +317,38 @@
             "Subject to species-specific biases in encounter, entry, and escape."
           ],
           [
-            "Requires minimal active field labour during deployment.",
+            "Requires minimal active field labor during deployment.",
             "Vulnerable to flooding, evaporation, debris accumulation, and disturbance."
           ],
           [
-            "Effective for standardised comparative studies.",
-            "Wet traps are lethal; dry traps still risk mortality without frequent checks."
+            "Effective for standardized comparative studies.",
+            "Wet traps are lethal; dry traps still pose mortality risks without frequent checks."
           ]
         ]
       },
       {
         "id": "precautions",
-        "title": "10. Precautions and best practices",
+        "title": "10. Precautions and Best Practices",
         "type": "list",
         "items": [
           "Set container rims strictly flush with the soil surface and seal all perimeter gaps.",
-          "Standardise trap dimensions, materials, and sampling effort across all comparison groups.",
+          "Standardize trap dimensions, materials, and sampling effort across all comparison groups.",
           "Shield traps against heavy precipitation, flooding, livestock, and accidental disturbance.",
-          "Follow safety and disposal guidelines for all chemical preservatives.",
-          "Inspect dry live-capture traps frequently to prevent predation, heat stress, and desiccation.",
-          "Document—never silently exclude—flooded, damaged, disturbed, or missing traps."
+          "Adhere to safety and disposal guidelines for all chemical preservatives.",
+          "Inspect dry live-capture traps frequently to prevent in-trap predation, heat stress, and desiccation.",
+          "Document—rather than silently excluding—flooded, damaged, disturbed, or missing traps."
         ],
         "figure": {
           "number": "Figure 7",
-          "title": "Sample retrieval",
+          "title": "Sample retrieval and specimen handling",
           "image": "assets/images/chapters/ENT-001/fig-7-sample-retrieval.png",
           "alt": "A collected sample being transferred into a labelled vial with trap ID and collection date.",
-          "caption": "Sample retrieval and transfer into a vial labelled with trap ID and collection date. Omit this figure if no field sampling occurred."
+          "caption": "Sample retrieval and transfer into a vial labelled with trap ID and collection date. Do not stage or harm live organisms for photography."
         }
       },
       {
         "id": "glossary",
-        "title": "11. Glossary of key terms",
+        "title": "11. Glossary of Key Terms",
         "type": "table",
         "headers": [
           "Term",
@@ -394,4 +394,3 @@
     ]
   }
 ]
-```[cite: 2]
