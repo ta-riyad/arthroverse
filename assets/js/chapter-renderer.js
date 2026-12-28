@@ -13,7 +13,7 @@ async function initReader() {
     currentIndex = allChapters.findIndex(ch => ch.id === chapterId);
     if (currentIndex < 0) throw new Error(`Chapter ${chapterId} was not found.`);
     renderChapter(allChapters[currentIndex]);
-    setupProgress();
+    makeBook();
   } catch (error) {
     contentRoot.innerHTML = `<p class="loading">${escapeHTML(error.message)} Return to the <a href="../index.html">chapter library</a>.</p>`;
   }
@@ -30,7 +30,7 @@ function renderChapter(ch) {
     ${ch.sections.map(renderSection).join('')}`;
   toc.innerHTML = ch.sections.map(section => `<a href="#${escapeHTML(section.id)}">${escapeHTML(section.title)}</a>`).join('');
   renderPagination();
-  observeSections();
+  
   setupLightbox();
   const b = contentRoot.appendChild(document.createElement('button'));
   b.className = 'btn';
